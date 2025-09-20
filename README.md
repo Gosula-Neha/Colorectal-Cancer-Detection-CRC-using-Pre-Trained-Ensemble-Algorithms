@@ -1,0 +1,2 @@
+# Colorectal-Cancer-Detection-CRC-using-Pre-Trained-Ensemble-Algorithms
+CRC is one of the leading causes of cancer-related deaths worldwide. Traditional diagnostic are often invasive, time-consuming, and prone to human error. Therefore, the integration of machine learning techniques in medical diagnosis has gained significant attention for enhancing the precision and speed of colorectal cancer detection.
